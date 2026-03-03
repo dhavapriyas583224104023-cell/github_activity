@@ -1,0 +1,65 @@
+.container{
+    height: 50vh;
+    width: 100%;
+    color:white;
+}
+.nav-container{
+    color: white;
+    height: 20vh;
+    display: flex;
+    justify-content: space-between;
+}
+.list1{
+    color: white;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    width: 50%;
+    align-items: upright;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+#image{
+    height: 20vh;
+}
+#image img{
+    border: 1px solid white;
+    width: 50px;
+    height: 20%;
+    clip-path: circle(90%);
+}
+#outer{
+    text-align: right;
+}
+body{
+    position: sticky;
+    background-image: url(https://www.shutterstock.com/image-photo/blurred-male-hand-play-catching-260nw-1918320284.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    backdrop-filter: blur;
+}
+.arrow{
+    height: 6vh;
+    width: 50vh;
+    margin-top: 20px;
+    margin-right: 20px;
+}
+.line1{
+    background-color: red;
+    height: 2vh;
+    width: 50px;
+    margin-right: 0px;
+}
+.line2{
+    background-color: yellow;
+    height: 2vh;
+    width: 50px;
+}
+.line3{
+    background-color: aqua;
+    height: 2vh;
+    width: 50px;
+}
